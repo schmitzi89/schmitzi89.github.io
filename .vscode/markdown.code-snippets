@@ -1,0 +1,15 @@
+{
+  "Jekyll post front matter": {
+    "scope": "markdown",
+    "prefix": "post",
+    "body": [
+      "---",
+      "layout: post",
+      "title:  \"${1:Titel}\"",
+      "---",
+      "",
+      "$0"
+    ],
+    "description": "Front matter for a new blog post"
+  }
+}
